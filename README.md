@@ -23,7 +23,6 @@ Currently learning and exploring the field
 ## Also
 
 - I use Arch Linux as my daily driver
-- Writing technical notes and posts
 
 ---
 
