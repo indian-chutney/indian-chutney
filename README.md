@@ -32,7 +32,7 @@ Currently learning and exploring the field
 
 ---
 
-*Based in Hyderabad❤️ . btw, I use Arch.*
+*Based in Hyderabad❤️ .*
 <!--
 **indian-chutney/indian-chutney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
